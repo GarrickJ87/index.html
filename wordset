@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "World Set AI MVP"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/world-set-ai.git
+git push -u origin main
